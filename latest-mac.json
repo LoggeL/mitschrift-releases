@@ -1,11 +1,11 @@
 {
-  "version": "0.3.0",
-  "notes": "Unter „Aufnahme“ kannst du mit „Hook“ festlegen, welche Themen Codex nach diesem Gespräch sortieren soll. Die Zusammenfassungen erscheinen in der Mitschrift. In den Themenordnern findest du Markdown-Dateien mit den zugehörigen Textstellen und Zeitmarken. Für gespeicherte Gespräche gibt es den Hook unter „Weitere Aktionen“.\n\nDer Hook ist standardmäßig aus und gilt nur für ein Gespräch. Bei Aktivierung geht der fertige Text über deine Codex-Anmeldung an OpenAI. Die Audiodateien bleiben auf deinem Rechner.\n\nDie App verwendet für Cohere Transcribe 2 und Nano weiterhin Metal. Deine Modellauswahl bleibt erhalten.\n\nFür Macs mit Apple-Chip ab macOS 14.4 und eingerichtetem Python-Backend. Die App ist lokal signiert und hat keine Apple-Notarisierung.",
-  "pub_date": "2026-12-29T15:25:05.836Z",
+  "version": "0.3.2",
+  "notes": "Beim Wechsel zwischen Aufnahme, Mitschriften, Coach und Einstellungen gehen die Karten ineinander über. Wenn du eine Mitschrift auswählst, wandert ihr Titel aus der Liste in die Detailansicht. Die Auswahl gleitet mit, auch wenn du schnell weiterklickst.\n\nBeim Aufnehmen wird das Mikrofon zum Stoppsymbol. Ein Ring zeigt an, wann Mitschrift startet oder speichert. Das helle oder dunkle Design breitet sich vom angeklickten Schalter aus.\n\nMit „Bewegung reduzieren“ im Betriebssystem wechseln die Ansichten direkt. Die App läuft auf Tauri. Deine Aufnahmen und Modelle bleiben erhalten.",
+  "pub_date": "2026-12-31T03:09:47.978Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ1JyT01hQlE3SXRteThVMU43YVVSa0tBaHJKdWJDdm5ReUJxVDdIbWlicS9kTVd2aGlXVEdaV0VzVHZGZnFXRnhWTXlMYTFYSWhQdlhTTjk5Y3dtK0NVZGhROTVQcVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU3OTA1CWZpbGU6bWl0c2NocmlmdF8wLjMuMF9hYXJjaDY0LmFwcC50YXIuZ3oKOWc5bXhObm5xeWJ0VUxwbk0xU1JXcnQvdDJnUytweERYZzdDQ01TRmlJME9BN2UxL3pJSzluK0Jjc3JXblVtbzdqdDhkeEhQYmtqL2tmR1VSTkcxQUE9PQo=",
-      "url": "https://github.com/LoggeL/mitschrift-releases/releases/download/mac-v0.3.0/mitschrift_0.3.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ1JyT01hQlE3SW8rb2F4dWVqK3FvYTBqcm9LdzJLUjFtU04yVmo1MXljbi9qUGtLZlplKytDWjluL3ArY09WWlpNaTNwcEJaR1p1NXZ0anJ5MXNXdHJtdmFocFlEVVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg2NTg3CWZpbGU6bWl0c2NocmlmdF8wLjMuMl9hYXJjaDY0LmFwcC50YXIuZ3oKOUlHbWViY3FRWHkzQXZBQVRUcGxyenRiTWdPd1JYWGVhZm9IMjMvNm1ZMldSUmNFSGpDczFKUDVVZU41R1FsUlNxa0l1YTBpVCtyMDgzSlJUZzhmQWc9PQo=",
+      "url": "https://github.com/LoggeL/mitschrift-releases/releases/download/mac-v0.3.2/mitschrift_0.3.2_aarch64.app.tar.gz"
     }
   }
 }
