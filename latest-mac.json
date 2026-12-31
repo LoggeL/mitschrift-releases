@@ -1,11 +1,11 @@
 {
-  "version": "0.3.2",
-  "notes": "Beim Wechsel zwischen Aufnahme, Mitschriften, Coach und Einstellungen gehen die Karten ineinander über. Wenn du eine Mitschrift auswählst, wandert ihr Titel aus der Liste in die Detailansicht. Die Auswahl gleitet mit, auch wenn du schnell weiterklickst.\n\nBeim Aufnehmen wird das Mikrofon zum Stoppsymbol. Ein Ring zeigt an, wann Mitschrift startet oder speichert. Das helle oder dunkle Design breitet sich vom angeklickten Schalter aus.\n\nMit „Bewegung reduzieren“ im Betriebssystem wechseln die Ansichten direkt. Die App läuft auf Tauri. Deine Aufnahmen und Modelle bleiben erhalten.",
-  "pub_date": "2026-12-31T03:09:47.978Z",
+  "version": "0.3.3",
+  "notes": "Telegram TinyASR läuft lokal auf der CPU. Wähle es unter Einstellungen → Spracherkennung → Modell. Deutsch und Französisch brauchen 38,1 MB, das Startpaket mit sechs Sprachen 70,3 MB.\n\nDie Einstellungen sind kürzer. Unter „Hinweise“ findest du die Erklärungen. Dein bisheriges Modell bleibt ausgewählt.",
+  "pub_date": "2026-12-31T11:30:44.350Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ1JyT01hQlE3SW8rb2F4dWVqK3FvYTBqcm9LdzJLUjFtU04yVmo1MXljbi9qUGtLZlplKytDWjluL3ArY09WWlpNaTNwcEJaR1p1NXZ0anJ5MXNXdHJtdmFocFlEVVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg2NTg3CWZpbGU6bWl0c2NocmlmdF8wLjMuMl9hYXJjaDY0LmFwcC50YXIuZ3oKOUlHbWViY3FRWHkzQXZBQVRUcGxyenRiTWdPd1JYWGVhZm9IMjMvNm1ZMldSUmNFSGpDczFKUDVVZU41R1FsUlNxa0l1YTBpVCtyMDgzSlJUZzhmQWc9PQo=",
-      "url": "https://github.com/LoggeL/mitschrift-releases/releases/download/mac-v0.3.2/mitschrift_0.3.2_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ1JyT01hQlE3SXU1S1FSY0x1aHFoYklYZlR2VnB3U3NBYVVYTVI0eHVUKzBEVzJ5QnYyang0S1hnM09Wc2ZrTFN5Zm1BTmYwRndBdTRmcXBmWG9Ha1hiY0s1K0JiTUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE2NjQ0CWZpbGU6bWl0c2NocmlmdF8wLjMuM19hYXJjaDY0LmFwcC50YXIuZ3oKU00yWVV6cDBpdnlPQUdIQ0RDbHlFNkRoTUZla1UyekZlNDdLeHA5Y0NlSllsa3NKbkpvek5NQ1gxQ0FnZE5EUGVEK2NmWm1sWWEvRmFyTktzdzBNQmc9PQo=",
+      "url": "https://github.com/LoggeL/mitschrift-releases/releases/download/mac-v0.3.3/mitschrift_0.3.3_aarch64.app.tar.gz"
     }
   }
 }
